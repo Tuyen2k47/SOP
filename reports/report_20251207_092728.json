@@ -1,0 +1,31 @@
+{
+    "session_id": "20251207_092728",
+    "process_name": "Quy trinh lap rap",
+    "total_steps": 4,
+    "summary": [
+        {
+            "step_id": 1,
+            "object": "step1",
+            "timestamp": "09:27:44",
+            "duration": 16.48
+        },
+        {
+            "step_id": 2,
+            "object": "step2",
+            "timestamp": "09:28:25",
+            "duration": 40.92
+        },
+        {
+            "step_id": 3,
+            "object": "step3",
+            "timestamp": "09:28:56",
+            "duration": 30.97
+        },
+        {
+            "step_id": 4,
+            "object": "step4",
+            "timestamp": "09:29:32",
+            "duration": 36.56
+        }
+    ]
+}
